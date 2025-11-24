@@ -30,7 +30,7 @@
 
     if ($result->num_rows > 0) {
         echo "<table border='1'>";
-        echo "<tr><th>Rank</th><th>Handle</th><th>Wins</th><th>Losses</th><th>Rating</th></tr>";
+        echo "<tr><th>Rank</th><th>Handle</th><th>Wins</th><th>Losses</th></tr>";
 
         $rank = 1; 
 
@@ -40,7 +40,6 @@
             echo "<td>" . htmlspecialchars($row['handle']) . "</td>";
             echo "<td>" . $row['win'] . "</td>";
             echo "<td>" . $row['loss'] . "</td>";
-            echo "<td>" . $row['rating'] . "</td>"; 
             echo "</tr>";
             $rank++;
         }
